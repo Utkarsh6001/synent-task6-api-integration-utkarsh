@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Lookup | Utkarsh Kaushal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <h1>GitHub Lookup</h1>
+      <p>Search any GitHub handle to inspect profile stats and recent repositories.</p>
+      <p class="credit">Built by Utkarsh Kaushal</p>
+    </header>
+
+    <form id="lookup" class="bar" autocomplete="off">
+      <label class="sr-only" for="handle">GitHub username</label>
+      <input id="handle" name="handle" type="search" placeholder="e.g. torvalds" required>
+      <button type="submit">Inspect</button>
+    </form>
+
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <section id="output" class="output" hidden></section>
+  </main>
+</body>
+</html>
